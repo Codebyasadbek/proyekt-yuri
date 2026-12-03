@@ -21,9 +21,9 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=6">
-  <script src="js/i18n.js?v=6" defer></script>
-  <script src="js/main.js?v=6" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=7">
+  <script src="js/i18n.js?v=7" defer></script>
+  <script src="js/main.js?v=7" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -345,26 +345,14 @@
         <div class="section-head">
           <h2 class="section-title" data-i18n="doctors.title">Врачи и команда</h2>
         </div>
-        <div class="team-photos">
-          <button type="button" class="zoom" data-full="img/team-1.jpg" style="--ratio: 0.750">
-            <img src="img/team-1-thumb.webp" alt="Сотрудник клиники" data-i18n-attr="alt:team.photo" width="390" height="520" loading="lazy">
-          </button>
-          <button type="button" class="zoom" data-full="img/team-2.jpg" style="--ratio: 1.200">
-            <img src="img/team-2-thumb.webp" alt="Сотрудник клиники" data-i18n-attr="alt:team.photo" width="624" height="520" loading="lazy">
-          </button>
-          <button type="button" class="zoom" data-full="img/team-3.jpg" style="--ratio: 1.200">
-            <img src="img/team-3-thumb.webp" alt="Сотрудник клиники" data-i18n-attr="alt:team.photo" width="624" height="520" loading="lazy">
-          </button>
-          <button type="button" class="zoom" data-full="img/team-4.jpg" style="--ratio: 0.562">
-            <img src="img/team-4-thumb.webp" alt="Сотрудник клиники" data-i18n-attr="alt:team.photo" width="292" height="520" loading="lazy">
-          </button>
-          <button type="button" class="zoom" data-full="img/team-5.jpg" style="--ratio: 1.200">
-            <img src="img/team-5-thumb.webp" alt="Сотрудник клиники" data-i18n-attr="alt:team.photo" width="624" height="520" loading="lazy">
-          </button>
-        </div>
         <div class="doctors">
           <article class="doctor">
-            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">骆</span>
+            <button type="button" class="zoom doctor__photo" data-full="img/team-luo.jpg">
+              <picture>
+                <source type="image/webp" srcset="img/team-luo-card.webp">
+                <img src="img/team-luo.jpg" alt="Ло Юншэн (Андрей)" data-i18n-attr="alt:team.luo.name" width="768" height="640" loading="lazy">
+              </picture>
+            </button>
             <h3 data-i18n="team.luo.name">Ло Юншэн (Андрей)</h3>
             <p class="doctor__role" data-i18n="team.luo.role">Стоматолог</p>
             <p data-i18n="team.luo.lead">Умеет укротить страх перед бормашиной.</p>
@@ -378,8 +366,13 @@
             </details>
           </article>
           <article class="doctor">
-            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">孙</span>
-            <h3 data-i18n="team.sun.name">Сунь Бин</h3>
+            <button type="button" class="zoom doctor__photo" data-full="img/team-sun.jpg">
+              <picture>
+                <source type="image/webp" srcset="img/team-sun-card.webp">
+                <img src="img/team-sun.jpg" alt="Сунь Бин (Рома)" data-i18n-attr="alt:team.sun.name" width="768" height="640" loading="lazy">
+              </picture>
+            </button>
+            <h3 data-i18n="team.sun.name">Сунь Бин (Рома)</h3>
             <p class="doctor__role" data-i18n="team.sun.role">Медицинский руководитель клиники</p>
             <p data-i18n="team.sun.lead">Стоит на страже медицинских стандартов и безопасности лечения.</p>
             <details class="doctor__more">
@@ -392,8 +385,13 @@
             </details>
           </article>
           <article class="doctor">
-            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
-            <h3 data-i18n="team.hongwei.name">Лю Хунвэй</h3>
+            <button type="button" class="zoom doctor__photo" data-full="img/team-hongwei.jpg">
+              <picture>
+                <source type="image/webp" srcset="img/team-hongwei-card.webp">
+                <img src="img/team-hongwei.jpg" alt="Лю Хунвэй (Алексей)" data-i18n-attr="alt:team.hongwei.name" width="768" height="640" loading="lazy">
+              </picture>
+            </button>
+            <h3 data-i18n="team.hongwei.name">Лю Хунвэй (Алексей)</h3>
             <p class="doctor__role" data-i18n="team.hongwei.role">Ассистент стоматолога</p>
             <p data-i18n="team.hongwei.lead">Правая рука врача на приёме.</p>
             <details class="doctor__more">
@@ -406,8 +404,13 @@
             </details>
           </article>
           <article class="doctor">
-            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
-            <h3 data-i18n="team.lihong.name">Лю Лихун</h3>
+            <button type="button" class="zoom doctor__photo" data-full="img/team-lihong.jpg">
+              <picture>
+                <source type="image/webp" srcset="img/team-lihong-card.webp">
+                <img src="img/team-lihong.jpg" alt="Лю Лихун (Нина)" data-i18n-attr="alt:team.lihong.name" width="768" height="640" loading="lazy">
+              </picture>
+            </button>
+            <h3 data-i18n="team.lihong.name">Лю Лихун (Нина)</h3>
             <p class="doctor__role" data-i18n="team.lihong.role">Консультант по стоматологии</p>
             <p data-i18n="team.lihong.lead">Умеет разобрать любой сложный вопрос и превратить запутанный план лечения в простую и понятную историю.</p>
             <details class="doctor__more">
@@ -420,7 +423,12 @@
             </details>
           </article>
           <article class="doctor">
-            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
+            <button type="button" class="zoom doctor__photo" data-full="img/team-yanchi.jpg">
+              <picture>
+                <source type="image/webp" srcset="img/team-yanchi-card.webp">
+                <img src="img/team-yanchi.jpg" alt="Лю Яньчи (Юля)" data-i18n-attr="alt:team.yanchi.name" width="768" height="640" loading="lazy">
+              </picture>
+            </button>
             <h3 data-i18n="team.yanchi.name">Лю Яньчи (Юля)</h3>
             <p class="doctor__role" data-i18n="team.yanchi.role">Директор клиники</p>
             <p data-i18n="team.yanchi.lead">Хранит порядок и следит за атмосферой в клинике.</p>

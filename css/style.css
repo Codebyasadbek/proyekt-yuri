@@ -1226,26 +1226,6 @@ html[lang="zh-CN"] h3 {
 
 /* ========== Doctors ========== */
 
-.team-photos {
-  display: flex;
-  gap: 16px;
-  margin-bottom: 24px;
-}
-
-.team-photos .zoom {
-  flex: var(--ratio) 1 0;
-  min-width: 0;
-  aspect-ratio: var(--ratio);
-  /* small radius keeps the corner labels of the photos readable */
-  border-radius: 6px;
-}
-
-.team-photos img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 .doctors {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -1255,20 +1235,22 @@ html[lang="zh-CN"] h3 {
 
 .doctor {
   padding: 28px;
+  overflow: hidden;
   border-radius: var(--radius);
   background: #fff;
 }
 
-.doctor__seal {
-  display: grid;
-  place-items: center;
-  width: 64px;
-  height: 64px;
-  margin-bottom: 20px;
-  border-radius: 16px;
-  background: var(--sky);
-  font-size: 30px;
-  font-weight: 700;
+.doctor__photo {
+  width: calc(100% + 56px);
+  margin: -28px -28px 24px;
+  border-radius: 0;
+}
+
+.doctor__photo img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 6 / 5;
+  object-fit: cover;
 }
 
 .doctor h3 {
@@ -1334,19 +1316,6 @@ html[lang="zh-CN"] h3 {
 }
 
 @media (max-width: 960px) {
-  .team-photos {
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scrollbar-width: none;
-  }
-
-  .team-photos .zoom {
-    flex: none;
-    width: auto;
-    height: 260px;
-    scroll-snap-align: start;
-  }
-
   .doctors {
     grid-template-columns: none;
     grid-auto-columns: min(82%, 360px);
