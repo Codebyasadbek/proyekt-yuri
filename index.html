@@ -21,9 +21,9 @@
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="preload" href="fonts/onest-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=4">
-  <script src="js/i18n.js?v=4" defer></script>
-  <script src="js/main.js?v=4" defer></script>
+  <link rel="stylesheet" href="css/style.css?v=5">
+  <script src="js/i18n.js?v=5" defer></script>
+  <script src="js/main.js?v=5" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -343,24 +343,78 @@
     <section class="section section--soft" id="doctors">
       <div class="container">
         <div class="section-head">
-          <h2 class="section-title" data-i18n="doctors.title">Врачи</h2>
-          <p class="section-head__note" data-i18n="doctors.note">Скоро здесь появятся фото и опыт врачей клиники.</p>
+          <h2 class="section-title" data-i18n="doctors.title">Врачи и команда</h2>
         </div>
         <div class="doctors">
-          <article class="doctor is-placeholder">
-            <div class="doctor__photo" aria-hidden="true"></div>
-            <h3 data-i18n="doctors.name">Имя врача</h3>
-            <p data-i18n="doctors.role">Специализация · стаж</p>
+          <article class="doctor">
+            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">骆</span>
+            <h3 data-i18n="team.luo.name">Ло Юншэн (Андрей)</h3>
+            <p class="doctor__role" data-i18n="team.luo.role">Стоматолог</p>
+            <p data-i18n="team.luo.lead">Умеет укротить страх перед бормашиной.</p>
+            <details class="doctor__more">
+              <summary data-i18n="team.more">Подробнее</summary>
+              <div data-i18n="team.luo.text">
+                <p>За его плечами большой опыт общей стоматологии: имплантация, эндодонтическое лечение, протезирование зубов, терапия пародонта и малоинвазивное удаление.</p>
+                <p>Он не любит суеты на приёме, всегда внимательно изучает ситуацию, строит понятный индивидуальный план лечения. Каждый шаг он объясняет простым языком, чтобы пациент знал, чего ожидать.</p>
+                <p>Для него приоритет — безопасность процедур и долговечный эффект. Много лет он принимает пациентов из России, прекрасно понимает их опасения при поездке на лечение. Он спокойно и терпеливо ведёт приём, помогая гостям чувствовать себя уверенно.</p>
+              </div>
+            </details>
           </article>
-          <article class="doctor is-placeholder">
-            <div class="doctor__photo" aria-hidden="true"></div>
-            <h3 data-i18n="doctors.name">Имя врача</h3>
-            <p data-i18n="doctors.role">Специализация · стаж</p>
+          <article class="doctor">
+            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">孙</span>
+            <h3 data-i18n="team.sun.name">Сунь Бин</h3>
+            <p class="doctor__role" data-i18n="team.sun.role">Медицинский руководитель клиники</p>
+            <p data-i18n="team.sun.lead">Стоит на страже медицинских стандартов и безопасности лечения.</p>
+            <details class="doctor__more">
+              <summary data-i18n="team.more">Подробнее</summary>
+              <div data-i18n="team.sun.text">
+                <p>Он следит за качеством лечения и соблюдением всех клинических правил, помогает врачам разбирать сложные клинические ситуации.</p>
+                <p>Он готов разобрать любые медицинские вопросы пациентов, простыми словами объяснить все нюансы лечения.</p>
+                <p>Много лет работает с пациентами из России, хорошо понимает их опасения, следит, чтобы лечение было безопасным, качественным и комфортным.</p>
+              </div>
+            </details>
           </article>
-          <article class="doctor is-placeholder">
-            <div class="doctor__photo" aria-hidden="true"></div>
-            <h3 data-i18n="doctors.name">Имя врача</h3>
-            <p data-i18n="doctors.role">Специализация · стаж</p>
+          <article class="doctor">
+            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
+            <h3 data-i18n="team.hongwei.name">Лю Хунвэй</h3>
+            <p class="doctor__role" data-i18n="team.hongwei.role">Ассистент стоматолога</p>
+            <p data-i18n="team.hongwei.lead">Правая рука врача на приёме.</p>
+            <details class="doctor__more">
+              <summary data-i18n="team.more">Подробнее</summary>
+              <div data-i18n="team.hongwei.text">
+                <p>Он готовит инструменты и материалы к приёму, помогает доктору во время всех лечебных процедур, бережно заботится о пациентах прямо в кресле.</p>
+                <p>Следит за стерильностью, порядком в кабинете и самочувствием пациента на протяжении всего визита. Он всегда рядом, чтобы поддержать, ответить на вопросы и снять тревогу.</p>
+                <p>Часто встречает пациентов из России, понимает их переживания перед лечением и делает всё, чтобы каждый этап приёма был комфортным.</p>
+              </div>
+            </details>
+          </article>
+          <article class="doctor">
+            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
+            <h3 data-i18n="team.lihong.name">Лю Лихун</h3>
+            <p class="doctor__role" data-i18n="team.lihong.role">Консультант по стоматологии</p>
+            <p data-i18n="team.lihong.lead">Умеет разобрать любой сложный вопрос и превратить запутанный план лечения в простую и понятную историю.</p>
+            <details class="doctor__more">
+              <summary data-i18n="team.more">Подробнее</summary>
+              <div data-i18n="team.lihong.text">
+                <p>Она отлично знает все услуги клиники, сроки процедур и особенности каждого варианта лечения. Внимательно слушает пожелания пациентов, подробно рассказывает о вариантах лечения, стоимости и расписании, помогает подобрать удобное время для визита.</p>
+                <p>Она — главное связующее звено между пациентом и врачом: успокаивает волнение, отвечает на все вопросы и сопровождает гостей на каждом этапе.</p>
+                <p>Много лет работает с пациентами из России, прекрасно понимает сложности поездки на лечение из другой страны, терпеливо объясняет всё, чтобы визит в клинику был спокойным и предсказуемым.</p>
+              </div>
+            </details>
+          </article>
+          <article class="doctor">
+            <span class="doctor__seal" lang="zh-CN" aria-hidden="true">刘</span>
+            <h3 data-i18n="team.yanchi.name">Лю Яньчи (Юля)</h3>
+            <p class="doctor__role" data-i18n="team.yanchi.role">Директор клиники</p>
+            <p data-i18n="team.yanchi.lead">Хранит порядок и следит за атмосферой в клинике.</p>
+            <details class="doctor__more">
+              <summary data-i18n="team.more">Подробнее</summary>
+              <div data-i18n="team.yanchi.text">
+                <p>Она координирует всю работу команды, контролирует стандарты обслуживания и помогает найти решение в любых непростых ситуациях. Именно она объединяет врачей, консультантов и весь персонал, чтобы работа шла слаженно.</p>
+                <p>Она всегда внимательно выслушивает пожелания пациентов, берёт на себя сложные вопросы и заботится, чтобы каждый гость чувствовал себя у нас желанным.</p>
+                <p>Много лет работает с пациентами из России, хорошо знает все нюансы поездки на лечение из другой страны, делает всё, чтобы визит в клинику был простым, спокойным и приятным.</p>
+              </div>
+            </details>
           </article>
           <div class="doctor-cta">
             <p class="doctor-cta__title" data-i18n="doctors.ctaTitle">Не знаете, к какому врачу?</p>

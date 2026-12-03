@@ -1228,37 +1228,72 @@ html[lang="zh-CN"] h3 {
 
 .doctors {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
+  align-items: start;
   gap: 24px;
 }
 
-.doctor__photo {
-  aspect-ratio: 4 / 5;
-  margin-bottom: 16px;
+.doctor {
+  padding: 28px;
   border-radius: var(--radius);
-  background: #e6edf0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23cfdade'%3E%3Ccircle cx='12' cy='8' r='4.2'/%3E%3Cpath d='M3.5 22c0-4.7 3.8-8.5 8.5-8.5s8.5 3.8 8.5 8.5z'/%3E%3C/svg%3E") center 70% / 62% no-repeat;
+  background: #fff;
+}
+
+.doctor__seal {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 20px;
+  border-radius: 16px;
+  background: var(--sky);
+  font-size: 30px;
+  font-weight: 700;
 }
 
 .doctor h3 {
   margin-bottom: 4px;
-  font-size: 19px;
+  font-size: 21px;
 }
 
 .doctor p {
-  margin: 0;
+  margin: 0 0 12px;
   font-size: 15px;
+}
+
+.doctor .doctor__role {
   color: var(--muted);
 }
 
-.doctor.is-placeholder h3 {
-  color: var(--muted);
+.doctor__more summary {
+  width: fit-content;
+  padding: 6px 0;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.doctor__more summary::-webkit-details-marker {
+  display: none;
+}
+
+.doctor__more[open] summary {
+  margin-bottom: 8px;
+}
+
+.doctor__more p:last-child {
+  margin-bottom: 0;
 }
 
 .doctor-cta {
   display: flex;
   flex-direction: column;
+  align-self: stretch;
   justify-content: flex-end;
-  aspect-ratio: 4 / 5;
+  min-height: 260px;
   padding: 28px;
   border-radius: var(--radius);
   background: var(--sky);
@@ -1281,7 +1316,7 @@ html[lang="zh-CN"] h3 {
 @media (max-width: 960px) {
   .doctors {
     grid-template-columns: none;
-    grid-auto-columns: 62%;
+    grid-auto-columns: min(82%, 360px);
     grid-auto-flow: column;
     overflow-x: auto;
     scroll-snap-type: x mandatory;
