@@ -103,6 +103,7 @@ window.I18N = {
     'ticket.copy': '复制地址',
 
     'doctors.title': '我们的团队',
+    'team.photo': '诊所团队成员',
     'doctors.ctaTitle': '不知道该找哪位医生？',
     'doctors.ctaText': '先预约免费检查，医生会为您制定治疗方案。',
     'doctors.ctaLink': '预约检查',
