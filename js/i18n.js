@@ -130,6 +130,7 @@ window.I18N = {
 
     'reviews.title': '患者评价',
     'reviews.empty': '患者评价即将更新。',
+    'reviews.photo': '俄罗斯客人到访品正口腔',
 
     'faq.title': '常见问题',
     'faq.lead': '没有找到答案？提交预约，我们会尽快回复。',

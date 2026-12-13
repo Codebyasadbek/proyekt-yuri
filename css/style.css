@@ -1020,7 +1020,8 @@ html[lang="zh-CN"] h3 {
   transform: scale(1.03);
 }
 
-.clinic__media .zoom {
+.clinic__media .zoom,
+.reviews__photo .zoom {
   border-radius: var(--radius-lg);
 }
 
@@ -1332,8 +1333,21 @@ html[lang="zh-CN"] h3 {
 
 /* ========== Reviews ========== */
 
-.reviews > div {
-  max-width: 760px;
+.reviews {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 72px;
+}
+
+.reviews__photo {
+  margin: 0;
+}
+
+.reviews__photo figcaption {
+  margin-top: 12px;
+  font-size: 14px;
+  color: var(--muted);
 }
 
 .quote {
@@ -1367,6 +1381,11 @@ html[lang="zh-CN"] h3 {
 }
 
 @media (max-width: 960px) {
+  .reviews {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
   .quote {
     padding: 64px 24px 28px;
   }
