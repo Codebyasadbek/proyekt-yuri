@@ -1315,6 +1315,13 @@ html[lang="zh-CN"] h3 {
   font-size: 15px;
 }
 
+@media (min-width: 961px) {
+  .doctor-cta {
+    grid-column: 1 / -1;
+    min-height: 0;
+  }
+}
+
 @media (max-width: 960px) {
   .doctors {
     grid-template-columns: none;
